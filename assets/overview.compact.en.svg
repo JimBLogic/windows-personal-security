@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="450" viewBox="0 0 500 450" xml:lang="en" role="img" aria-labelledby="title desc">
+  <title id="title">Your learning path</title>
+  <desc id="desc">Windows Security · Account recovery · Backups and restore · Network and gaming · Weekly monitoring · App and browser privacy</desc>
+  <rect width="500" height="450" rx="22" fill="#11253a"/>
+  <g font-family="system-ui,sans-serif">
+    <text x="25" y="47" fill="#fff" font-size="31" font-weight="700">Your learning path</text>
+    <path d="M48 95V396" stroke="#56939d" stroke-width="3"/>
+    <circle cx="48" cy="96" r="22" fill="#76e5cf"/>
+    <text x="48" y="105" font-size="25" font-weight="750" text-anchor="middle" fill="#102b40">1</text>
+    <text x="89" y="105" font-size="27" font-weight="600" fill="#f3f8fc">Windows Security</text>
+    <circle cx="48" cy="156" r="22" fill="#76e5cf"/>
+    <text x="48" y="165" font-size="25" font-weight="750" text-anchor="middle" fill="#102b40">2</text>
+    <text x="89" y="165" font-size="27" font-weight="600" fill="#f3f8fc">Account recovery</text>
+    <circle cx="48" cy="216" r="22" fill="#76e5cf"/>
+    <text x="48" y="225" font-size="25" font-weight="750" text-anchor="middle" fill="#102b40">3</text>
+    <text x="89" y="225" font-size="27" font-weight="600" fill="#f3f8fc">Backups and restore</text>
+    <circle cx="48" cy="276" r="22" fill="#76e5cf"/>
+    <text x="48" y="285" font-size="25" font-weight="750" text-anchor="middle" fill="#102b40">4</text>
+    <text x="89" y="285" font-size="27" font-weight="600" fill="#f3f8fc">Network and gaming</text>
+    <circle cx="48" cy="336" r="22" fill="#76e5cf"/>
+    <text x="48" y="345" font-size="25" font-weight="750" text-anchor="middle" fill="#102b40">5</text>
+    <text x="89" y="345" font-size="27" font-weight="600" fill="#f3f8fc">Weekly monitoring</text>
+    <circle cx="48" cy="396" r="22" fill="#76e5cf"/>
+    <text x="48" y="405" font-size="25" font-weight="750" text-anchor="middle" fill="#102b40">6</text>
+    <text x="89" y="405" font-size="27" font-weight="600" fill="#f3f8fc">App and browser privacy</text>
+  </g>
+</svg>

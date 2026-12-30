@@ -14,6 +14,8 @@ On your own router: use the official manufacturer support page, ensure firmware 
 
 ![VPN configuration and performance guide](../assets/vpn.en.svg)
 
+**Visual reference from Proton** · [Proton VPN settings for Windows](https://protonvpn.com/support/protonvpn-windows-vpn-application#settings). Locate the settings menu and connection status. Compare the controls with the illustration without changing any switches.
+
 A VPN creates a tunnel to a provider. The provider becomes a point of trust; trackers, cookies, logins and malware are separate problems. Choose based on your needs, not a claim of invisibility.
 
 - [Proton VPN for Windows](https://protonvpn.com/support/protonvpn-windows-vpn-application): Windows client, free and paid plans. Install only from the official provider and choose the correct architecture.
@@ -22,11 +24,13 @@ A VPN creates a tunnel to a provider. The provider becomes a point of trust; tra
 
 ## 3. Reproducible gaming comparison (optional)
 
+**Blank worksheet.** Record latency in milliseconds. To find the median, sort the three measurements in each column and use the middle value.
+
 | Record | A: existing setup | B: one justified change |
 | --- | --- | --- |
 | Game, region, duration | same | same |
-| Median latency across 3 runs | measured | measured |
-| FPS/frame time, disconnections | measured | measured |
+| Median latency across 3 runs | — | — |
+| FPS/frame time, disconnections | — | — |
 | Protection settings | documented | unchanged unless this is the option under test |
 
 Use the same game, settings, server region, duration and similar network conditions. Don't claim a single FPS measurement generalizes. If latency or connectivity becomes unacceptable, undo the one VPN adjustment. Some games restrict VPN use; follow their terms.

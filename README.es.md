@@ -1,21 +1,17 @@
 # Seguridad personal en Windows 11
 
-![Windows Personal Security — portada del proyecto](assets/banner.es.svg)
-
 [English](README.md) · Guía educativa independiente · Versión 0.3 · No requiere instalación para empezar
 
-Guía práctica e independiente para proteger un PC personal sin renunciar al uso cotidiano y a los videojuegos. De principiante a avanzado, con rutas de Windows, alternativas gratuitas y de código abierto y un itinerario opcional con Proton. Observa primero, comprueba los resultados y conserva las evidencias en privado.
+<picture>
+  <source media="(max-width: 979px)" srcset="assets/banner.compact.es.svg">
+  <img src="assets/banner.es.svg" alt="Seguridad personal · Windows 11">
+</picture>
 
-![Itinerario de seis módulos de protección personal](assets/overview.es.svg)
+Revisa tu PC de uso diario sin interrumpir tus juegos ni tu trabajo. Empieza por el firewall, el antivirus y la recuperación de cuentas. Necesitas Windows 11 y permiso para revisar el equipo.
 
-## Elige tu ruta
+**[Primera revisión · 20 minutos](checklist.es.md)** · [Seis módulos](#guías-paso-a-paso) · [Herramientas](tools.es.md)
 
-| Ruta | Qué hacer |
-| --- | --- |
-| **20 min · Inicio seguro** | Revisa firewall, antivirus y recuperación del gestor sin cambiar nada. |
-| **Gratuita con herramientas abiertas** | Windows integrado + Firefox/uBlock Origin, un gestor de contraseñas y MFA, copia independiente. |
-| **Proton gratuito o de pago** | Mantén las protecciones de Windows; integra Pass, Mail, Drive y VPN según tus necesidades, sin duplicar gestores. |
-| **Avanzada** | PowerShell de solo lectura y prácticas de restauración y monitorización separadas del equipo habitual. |
+**Qué puedes comprobar.** Las referencias muestran dónde mirar. La prueba en un PC real sigue pendiente. Si falta un dato, anota «desconocido» y conserva la configuración.
 
 ## Guías paso a paso
 
@@ -30,6 +26,19 @@ Guía práctica e independiente para proteger un PC personal sin renunciar al us
 
 [**Catálogo de herramientas gratuitas y de pago**](tools.es.md) · [Ficha local de comprobación](checklist.es.md) · [Fuentes y atribuciones](SOURCES.es.md)
 
+<picture>
+  <source media="(max-width: 979px)" srcset="assets/overview.compact.es.svg">
+  <img src="assets/overview.es.svg" alt="Seguridad de Windows · Cuentas y recuperación · Copias y restauración · Red y videojuegos · Revisión semanal · Permisos y navegador">
+</picture>
+
+## Elige tu ruta
+
+| Ruta | Qué hacer |
+| --- | --- |
+| **Gratuita con herramientas abiertas** | Windows integrado + Firefox/uBlock Origin, un gestor de contraseñas y MFA, copia independiente. |
+| **Proton gratuito o de pago** | Mantén las protecciones de Windows; integra Pass, Mail, Drive y VPN según tus necesidades, sin duplicar gestores. |
+| **Avanzada** | PowerShell de solo lectura y prácticas de restauración y monitorización separadas del equipo habitual. |
+
 ## Antes de empezar
 
 - Windows 11 en un equipo propio o autorizado. Ruta básica: sin Python, Docker ni privilegios añadidos. Los pasos pueden variar según edición, idioma y versión; consulta la documentación oficial.
@@ -39,6 +48,6 @@ Guía práctica e independiente para proteger un PC personal sin renunciar al us
 
 ## Proyectos relacionados, alcances diferentes
 
-- [Firmware Integrity Baseline](https://github.com/JimBLogic/firmware-integrity-baseline) — inventario e integridad de firmware, no certificación.
+- [Firmware Integrity Baseline](https://github.com/JimBLogic/firmware-integrity-baseline) — compara observaciones ficticias en una demo sin conexión. Las pruebas físicas siguen pendientes.
 - [Defensive Homelab](https://github.com/JimBLogic/defensive-homelab-blue-team) — monitorización y respuesta en laboratorio.
 - [CyberDailyLog](https://github.com/JimBLogic/CyberDailyLog) — contexto de vulnerabilidades publicadas, no SIEM.

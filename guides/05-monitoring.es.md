@@ -8,7 +8,7 @@
 
 ![Referencia del historial de protección: captura completa real y flechas externas](../assets/official/protection-history.es.svg)
 
-*Captura oficial de Microsoft, íntegra y sin alterar; flechas fuera de la imagen. Los valores son ejemplos oficiales, no los de tu equipo. Used with permission from Microsoft. [Artículo oficial](https://support.microsoft.com/en-us/windows/security/windows-security/protection-history-in-the-windows-security-app) · [Original a tamaño completo](https://support.microsoft.com/es-es/windows/media/protection-history.png).*
+*Captura oficial de Microsoft, íntegra y sin alterar; flechas fuera de la imagen. Los valores son ejemplos oficiales, no los de tu equipo. Used with permission from Microsoft. [Artículo oficial](https://support.microsoft.com/es-es/windows/security/windows-security/protection-history-in-the-windows-security-app) · [Original a tamaño completo](https://support.microsoft.com/es-es/windows/media/protection-history.png).*
 
 - Semanalmente: abre Seguridad de Windows → **Historial de protección**; anota toda detección nueva y su acción. Una vista vacía no demuestra seguridad.
 - Configuración → Windows Update → Historial de actualizaciones: anota si las actualizaciones de seguridad están al día y si queda un reinicio pendiente; prográmalo fuera del horario de juegos.
@@ -19,9 +19,9 @@
 
 | Herramienta | Modelo | Uso práctico |
 | --- | --- | --- |
-| [Process Explorer](https://learn.microsoft.com/en-us/sysinternals/downloads/process-explorer) (EN) | Utilidad gratuita de Microsoft, no de código abierto | Examinar procesos y diagnosticar consumo de recursos. |
+| [Process Explorer](https://learn.microsoft.com/es-es/sysinternals/downloads/process-explorer) | Utilidad gratuita de Microsoft, no de código abierto | Examinar procesos y diagnosticar consumo de recursos. |
 | [Microsoft Sysinternals Autoruns](https://learn.microsoft.com/es-es/sysinternals/downloads/autoruns) | Utilidad gratuita de Microsoft, no de código abierto | Revisar elementos de inicio automático. No desactives ni borres entradas desconocidas: investiga antes. |
-| [Sysmon](https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon) (EN) | Utilidad gratuita de Microsoft Sysinternals; instalación modifica el sistema | Practicar con eventos y procesos inocuos en una máquina virtual desechable antes de instalarlo en el PC habitual. |
+| [Sysmon](https://learn.microsoft.com/es-es/sysinternals/downloads/sysmon) | Utilidad gratuita de Microsoft Sysinternals; instalación modifica el sistema | Practicar con eventos y procesos inocuos en una máquina virtual desechable antes de instalarlo en el PC habitual. |
 | [Defensive Homelab](https://github.com/JimBLogic/defensive-homelab-blue-team) | Laboratorio del proyecto | Aprender monitorización y clasificación de alertas con cargas aisladas, no en equipos en producción. |
 
 Utiliza solo distribuidores oficiales y verifica el editor o firma cuando proceda. Estas herramientas pueden revelar nombres de cuenta, rutas y detalles de red. No subas registros, listas de procesos ni archivos a servicios externos de análisis por defecto. Las funciones de reputación en línea pueden transmitir identificadores o archivos; revísalas antes de activarlas.

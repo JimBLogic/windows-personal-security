@@ -16,6 +16,8 @@ Review Diagnostics & feedback. Optional diagnostic data and required telemetry a
 
 ![Firefox privacy panel guide](../assets/browser.en.svg)
 
+**Visual reference from Mozilla Support** · [Global tracking protection settings](https://support.mozilla.org/en-US/kb/enhanced-tracking-protection-firefox-desktop#w_adjust-your-global-enhanced-tracking-protection-settings). Identify the shield and the active mode. Compare Standard and Strict before changing anything.
+
 1. Install Firefox from its [official download page](https://www.mozilla.org/en-US/firefox/new/), or update your existing copy via its Help → About Firefox page. Don't import every old add-on.
 2. Open Settings → Privacy & Security. Begin with Enhanced Tracking Protection Standard; try Strict only if it matches your needs, and test logins/video afterward.
 3. Install [uBlock Origin](https://github.com/gorhill/uBlock) from the official Mozilla Add-ons link in the project's README, check the publisher and permissions, then leave standard lists initially. Avoid overlapping blockers. Browser support differs; don't assume that full uBlock Origin is available on every Chromium browser.
