@@ -1,31 +1,61 @@
-# Protección de Windows
+# Seguridad de Windows: revisión guiada
 
-[English](01-windows-protection.en.md) · [Inicio](../README.es.md)
+[English](01-windows-protection.en.md) · [Inicio](../README.es.md) · [Catálogo de herramientas](../tools.es.md)
 
-![Protección de Windows — esquema didáctico propio](../assets/01-windows-protection.es.svg)
+**Tiempo orientativo:** 25–35 min · Sin privilegios adicionales en la ruta básica; sin pruebas realizadas en tu equipo.
 
-## 1. Comprueba
+## 1. Localiza los controles reales (2 minutos)
 
-Abre Inicio → Seguridad de Windows → Firewall y protección de red. Comprueba el perfil activo y que el firewall esté habilitado. Prefiere una excepción específica y justificada para una aplicación antes que un puerto o directorio amplio. No cambies políticas corporativas.
+1. Pulsa la tecla Windows, escribe **Seguridad de Windows** y abre la aplicación integrada. Alternativa: Configuración → Privacidad y seguridad → Seguridad de Windows → Abrir Seguridad de Windows.
+2. En la vista general, identifica si otro antivirus gestiona la protección. No ejecutes dos motores antivirus en tiempo real simplemente porque parezca mejor.
+3. Si el equipo está gestionado por una organización, no eludas las restricciones. Sigue su política informática. Consulta la [vista general oficial](https://support.microsoft.com/es-es/windows/security/windows-security/windows-security-app-overview).
 
-## 2. Revisa
+## 2. Firewall y protección de red (8 minutos)
 
-Abre Protección contra virus y amenazas. Comprueba el proveedor activo, las actualizaciones, la protección en tiempo real y el historial de protección. No desactives Defender ni excluyas carpetas de juegos solo para ganar FPS.
+![Ventana didáctica con los perfiles del firewall](../assets/firewall.es.svg)
 
-## 3. Verifica
+1. Abre **Firewall y protección de red**. Identifica el perfil activo; una red doméstica puede ser Privada, una Wi-Fi desconocida debe seguir siendo Pública.
+2. Abre cada perfil y comprueba el estado del firewall. Un estado desactivado o inesperado requiere investigación, no un reinicio masivo de reglas.
+3. Abre **Permitir una aplicación a través del firewall** solo para revisar las excepciones existentes. Si un juego fiable necesita una regla, verifica el editor y limita la excepción a lo necesario; no habilites todos los perfiles ni abras puertos del router indiscriminadamente.
+4. Vuelve a los perfiles y confirma el estado previsto. **Evidencia:** anota el perfil y estado habilitado/desconocido en privado, no el nombre de la red. [Instrucciones y captura oficiales](https://support.microsoft.com/es-es/windows/security/windows-security/firewall-and-network-protection-in-the-windows-security-app).
 
-Abre Control de aplicaciones y explorador. Revisa la protección basada en reputación; la disponibilidad del Control inteligente de aplicaciones depende de la instalación. Usa las horas activas de Windows Update en vez de desactivar las actualizaciones.
+## 3. Antivirus Microsoft Defender (10 minutos)
 
-## 4. Avanzado / opcional
+![Ventana didáctica de comprobación de Defender](../assets/defender.es.svg)
 
-Opcional: abre Windows PowerShell (no CMD). Ejecuta primero `Get-Command Get-MpComputerStatus,Get-NetFirewallProfile -ErrorAction SilentlyContinue`. Si están disponibles, consulta `Get-MpComputerStatus | Select-Object AntivirusEnabled,RealTimeProtectionEnabled,AntivirusSignatureLastUpdated` y `Get-NetFirewallProfile | Select-Object Name,Enabled`. Son consultas de solo lectura; si el comando no existe o se deniega el acceso, el estado es desconocido, no desactivado. Recurre a un administrador solo si procede.
+1. Abre **Protección contra virus y amenazas** → Administrar la configuración (si Defender es el proveedor). Revisa la protección en tiempo real, basada en la nube y contra alteraciones, si aparecen. No las desactives para jugar. Los servicios en la nube implican tratamiento de datos por parte del proveedor: lee la descripción de las opciones y decide conscientemente.
+2. Vuelve a Actualizaciones de protección; comprueba la última actualización de firmas. Ejecuta un examen rápido si quieres revisar el sistema, preferiblemente mientras no juegas.
+3. Abre **Historial de protección**; revisa acciones pendientes, fechas y elementos afectados en privado. No restaures ni permitas una detección solo porque lo diga un juego o un foro.
+4. Revisa las exclusiones sin añadir ninguna. Las exclusiones amplias reducen la visibilidad. Que un juego vaya lento no basta para justificarlas. **Evidencia:** proveedor, estado de protección y última actualización; el historial permanece privado. [Guía de Defender](https://support.microsoft.com/es-es/windows/security/threat-malware-protection/virus-and-threat-protection-in-the-windows-security-app) · [Historial de protección (EN)](https://support.microsoft.com/en-us/windows/security/windows-security/protection-history-in-the-windows-security-app).
 
-## Fuentes oficiales y ampliación
+## 4. Reputación y actualizaciones (5–10 minutos)
 
-- [Windows Security / Seguridad de Windows](https://support.microsoft.com/en-us/windows/security/windows-security/windows-security-app-overview)
-- [Firewall](https://support.microsoft.com/es-es/windows/security/windows-security/firewall-and-network-protection-in-the-windows-security-app)
-- [Antivirus](https://support.microsoft.com/en-us/windows/security/threat-malware-protection/virus-and-threat-protection-in-the-windows-security-app)
-- [App & browser control / Control de aplicaciones](https://support.microsoft.com/es-es/windows/security/windows-security/app-browser-control-in-the-windows-security-app)
-- [Get-Command](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/get-command)
+![Ventana didáctica de protección de aplicaciones y navegación](../assets/reputation.es.svg)
 
-[Registrar resultados en privado](../checklist.es.md)
+- Abre **Control de aplicaciones y explorador** → Configuración de protección basada en reputación; revisa SmartScreen y la protección frente a aplicaciones potencialmente no deseadas. El Control inteligente de aplicaciones puede no estar disponible en todas las instalaciones. No restablezcas Windows solo para cambiarlo.
+- Configuración → Windows Update → Opciones avanzadas → Horas activas. Define un horario razonable para evitar reinicios inoportunos; mantén las actualizaciones habilitadas.
+- Consulta **Seguridad del dispositivo** para conocer las protecciones declaradas y usa [Firmware Integrity Baseline](https://github.com/JimBLogic/firmware-integrity-baseline) para estudiar firmware/TPM/Arranque seguro con más profundidad. No alteres el firmware solo para conseguir un icono verde.
+- [Guía oficial de aplicaciones](https://support.microsoft.com/es-es/windows/security/windows-security/app-browser-control-in-the-windows-security-app) · [Horas activas](https://support.microsoft.com/es-es/windows/deployment/updates-lifecycle/keep-your-pc-up-to-date-with-active-hours).
+
+## 5. Comprobaciones técnicas opcionales (solo lectura)
+
+Abre **Windows PowerShell** desde Inicio, no el Símbolo del sistema. No hace falta Python ni Docker. Comprueba primero que los comandos existen:
+
+```powershell
+Get-Command Get-MpComputerStatus,Get-NetFirewallProfile -ErrorAction SilentlyContinue
+```
+
+Si existen ambos, ejecuta las dos consultas por separado. Si un cmdlet no está disponible o se deniega el acceso, registra **desconocido**. No eleves privilegios solo para eliminar un resultado desconocido.
+
+```powershell
+Get-MpComputerStatus | Select-Object AntivirusEnabled,RealTimeProtectionEnabled,AntivirusSignatureLastUpdated
+Get-NetFirewallProfile | Select-Object Name,Enabled
+```
+
+Muestran el estado declarado por el sistema, no prueban la ausencia de malware. [Get-MpComputerStatus](https://learn.microsoft.com/en-us/powershell/module/defender/get-mpcomputerstatus) · [Get-NetFirewallProfile](https://learn.microsoft.com/en-us/powershell/module/netsecurity/get-netfirewallprofile) (EN).
+
+**Avanzado (opcional):** usa el [Analizador de rendimiento de Defender](https://learn.microsoft.com/en-us/defender-endpoint/tune-performance-defender-antivirus) (EN) cuando exista una pérdida de rendimiento medible. Algunas operaciones requieren privilegios elevados; las trazas pueden incluir procesos y rutas. Guárdalas en privado y revisa la documentación y el consumo de recursos antes de grabar. Nunca desactives la protección solo para comparar.
+
+**Detente y busca ayuda:** protección desactivada sin explicación, detecciones repetidas o indicios de compromiso activo. Continúa por [monitorización y respuesta](05-monitoring.es.md), no por una exclusión nueva.
+
+[Volver a la guía](../README.es.md) · [Fuentes y atribuciones](../SOURCES.es.md)

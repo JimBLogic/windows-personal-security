@@ -1,29 +1,38 @@
-# Privacidad de red y juegos
+# Privacidad de red sin perjudicar los juegos
 
-[English](04-network-gaming.en.md) · [Inicio](../README.es.md)
+[English](04-network-gaming.en.md) · [Inicio](../README.es.md) · [Catálogo de herramientas](../tools.es.md)
 
-![Privacidad de red y juegos — esquema didáctico propio](../assets/04-network-gaming.es.svg)
+**Tiempo orientativo:** 15–30 min · Sin privilegios adicionales en la ruta básica; sin pruebas realizadas en tu equipo.
 
-## 1. Comprueba
+## 1. Redes domésticas y públicas
 
-Utiliza el perfil de red pública en redes no fiables. Mantén activo el firewall y actualiza el router siguiendo las instrucciones oficiales del fabricante. No abras puertos del router sin una necesidad documentada.
+Configuración → Red e Internet → Wi-Fi o Ethernet → propiedades de la conexión actual. Mantén una conexión no fiable como Pública; el perfil Privado permite una mayor capacidad de detección de dispositivos en una red local fiable. Comprueba independientemente que el firewall esté habilitado. No cambies redes corporativas ni explores dispositivos ajenos.
 
-## 2. Revisa
+En tu propio router: consulta la página oficial del fabricante, comprueba si hay actualizaciones de firmware, utiliza una contraseña de administración única y revisa si es necesaria la administración remota. Un cambio en el router afecta a otros usuarios; prepara una forma de revertirlo y no abras puertos para esta guía.
 
-Si utilizas VPN, comprende dónde opera. No sustituye a la protección del equipo ni evita todo el seguimiento. Revisa el interruptor de bloqueo y el túnel dividido en la documentación oficial; el tráfico excluido queda fuera del túnel.
+## 2. Decide si necesitas VPN
 
-## 3. Verifica
+![Guía visual de configuración y rendimiento de VPN](../assets/vpn.es.svg)
 
-Para comparar el rendimiento, utiliza el mismo juego, ajustes, región del servidor y duración. Registra latencia, tiempo por fotograma o FPS e interrupciones en al menos tres ejecuciones comparables; evita cambiar varios controles a la vez.
+Una VPN crea un túnel hasta el proveedor. Este se convierte en un punto de confianza; el rastreo, las cookies, los inicios de sesión y el malware son problemas distintos. Elige según tus necesidades, no una promesa de invisibilidad.
 
-## 4. Avanzado / opcional
+- [Proton VPN para Windows](https://protonvpn.com/support/protonvpn-windows-vpn-application) (EN): cliente Windows, planes gratuitos y de pago. Instálalo solo desde el proveedor oficial y elige la arquitectura correcta.
+- Abre la aplicación, conecta a un servidor cercano si procede y revisa el [Interruptor de bloqueo de la VPN](https://protonvpn.com/support/what-is-kill-switch) y el [Túnel dividido de la VPN](https://protonvpn.com/support/protonvpn-split-tunneling) (EN). El interruptor avanzado puede impedir la conexión a Internet cuando la VPN se desconecta; las aplicaciones excluidas por túnel dividido quedan fuera del túnel.
+- Antes de cambiar nada, identifica si tu modelo de riesgos requiere bloqueo al desconectar o una conectividad local más cómoda. Cambia una opción cada vez; no desactives el firewall ni el antivirus de Windows.
 
-Opcional: si una aplicación falla con VPN activa, consulta la documentación oficial de la aplicación y la VPN antes de realizar un ajuste limitado y reversible. No desactives el firewall ni el antivirus para resolver el problema.
+## 3. Comparación reproducible en videojuegos (opcional)
 
-## Fuentes oficiales y ampliación
+| Registro | A: configuración actual | B: un cambio justificado |
+| --- | --- | --- |
+| Juego, región y duración | iguales | iguales |
+| Mediana de latencia en 3 pruebas | medida | medida |
+| FPS/tiempo por fotograma, desconexiones | medidos | medidos |
+| Protecciones | documentadas | iguales salvo la opción estudiada |
 
-- [Proton VPN kill switch](https://protonvpn.com/support/what-is-kill-switch)
-- [Proton VPN split tunneling / Túnel dividido](https://protonvpn.com/support/protonvpn-split-tunneling)
-- [Windows firewall](https://support.microsoft.com/en-us/windows/security/windows-security/firewall-and-network-protection-in-the-windows-security-app)
+Utiliza el mismo juego, ajustes, región, duración y unas condiciones de red comparables. No generalices a partir de una sola medición de FPS. Si la latencia o conectividad resulta inaceptable, revierte únicamente ese ajuste de VPN. Algunos juegos restringen las VPN: respeta sus condiciones.
 
-[Registrar resultados en privado](../checklist.es.md)
+**Alternativa:** si la VPN no es necesaria para tu modelo de riesgos, mantén el firewall y HTTPS, utiliza una red fiable y protege por separado el navegador y las cuentas. No hace falta comprar nada.
+
+**Avanzado:** el filtrado DNS o los cambios de red doméstica afectan a varios equipos y pueden romper la entrega de contenido. Evalúa una configuración comprobada en dispositivos propios antes de aplicarla a toda la casa. La privacidad DNS no hace privado todo el tráfico.
+
+[Volver a la guía](../README.es.md) · [Fuentes y atribuciones](../SOURCES.es.md)

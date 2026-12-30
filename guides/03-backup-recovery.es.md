@@ -1,30 +1,52 @@
-# Copias y recuperación
+# Copias recuperables y cifrado
 
-[English](03-backup-recovery.en.md) · [Inicio](../README.es.md)
+[English](03-backup-recovery.en.md) · [Inicio](../README.es.md) · [Catálogo de herramientas](../tools.es.md)
 
-![Copias y recuperación — esquema didáctico propio](../assets/03-backup-recovery.es.svg)
+**Tiempo orientativo:** 30–45 min · Sin privilegios adicionales en la ruta básica; sin pruebas realizadas en tu equipo.
 
-## 1. Comprueba
+## 1. Elige una copia recuperable, no solo sincronización
 
-Identifica documentos, fotos y otros archivos irreemplazables. Conserva una copia independiente, preferiblemente desconectada cuando no se utilice. La sincronización por sí sola no protege frente a todos los borrados o casos de ransomware.
+![Guía visual de copia y restauración](../assets/backup.es.svg)
 
-## 2. Revisa
+1. Identifica archivos irreemplazables: documentos, fotos y código de proyectos que todavía no tienen copias comprobadas.
+2. Procura tener tres copias, dos tipos de almacenamiento y una fuera del equipo o protegida independientemente; al menos una copia debería estar desconectada o protegida frente a cambios habituales. La sincronización puede replicar borrados.
+3. Comprueba que el destino sea el disco previsto, tenga espacio suficiente y no sea tu única copia. No formatees nada para esta práctica.
 
-Crea un archivo de práctica inocuo, haz una copia y restáuralo en otra carpeta. Compara el contenido y anota solo el éxito o fallo; nunca publiques nombres de archivos personales.
+**Ruta integrada en Windows:** conecta un disco externo propio; Panel de control → Sistema y seguridad → Historial de archivos. Selecciona la unidad correcta y actívalo únicamente tras confirmar el destino. Consulta las [capturas e instrucciones oficiales (EN)](https://support.microsoft.com/en-us/windows/experience/backup-recovery/backup-and-restore-with-file-history).
 
-## 3. Verifica
+## 2. Restaura un archivo de prueba inocuo (15 minutos)
 
-Si el cifrado de disco está habilitado, verifica que puedes recuperar la clave desde otro dispositivo fiable. Nunca la publiques. No cambies el cifrado ni el firmware sin una vía de recuperación verificada.
+1. Crea un archivo de texto nuevo llamado `backup-practice.txt` en una carpeta de práctica cubierta por la solución de copias. Escribe una frase inocua.
+2. Ejecuta la copia, comprueba que existe una versión guardada, conserva en otra carpeta una copia de referencia con el contenido inicial y crea otra versión con texto diferente.
+3. Restaura la primera versión **en una carpeta distinta**, no sobre el original. Con Historial de archivos, usa Versiones anteriores y el destino de restauración disponible; en otras herramientas, sigue su proceso admitido de restauración.
+4. Compara ambas copias visualmente o mediante la comparación opcional de SHA-256 indicada abajo. Un hash coincidente de dos copias conocidas demuestra la igualdad de bytes de ese archivo, no la integridad del sistema entero.
 
-## 4. Avanzado / opcional
+Requisitos opcionales de PowerShell: abre Windows PowerShell y comprueba `Get-Command Get-FileHash -ErrorAction SilentlyContinue`. Crea las carpetas de práctica `reference` y `restored` en el mismo directorio y coloca allí, respectivamente, la referencia inicial y la versión restaurada. Desde ese directorio:
 
-Si sospechas un compromiso, conserva las evidencias importantes, evita restaurar ejecutables desconocidos y busca ayuda desde un equipo limpio. Una copia o reinstalación no demuestra la eliminación total de una infección.
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\reference\backup-practice.txt'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\restored\backup-practice.txt'
+```
 
-## Fuentes oficiales y ampliación
+Utiliza las rutas que existan realmente, no archivos privados. Compara el hash de la versión original con el de la versión restaurada. Si el contenido difiere, no des por superada la prueba.
 
-- [BitLocker recovery / Recuperación BitLocker](https://support.microsoft.com/en-us/windows/security/encryption/back-up-your-bitlocker-recovery-key)
-- [File History / Historial de archivos](https://support.microsoft.com/en-us/windows/experience/backup-recovery/backup-and-restore-with-file-history)
-- [Proton Drive version history / Versiones](https://proton.me/support/version-history)
-- [Firmware Integrity Baseline](https://github.com/JimBLogic/firmware-integrity-baseline)
+## 3. Alternativas para proteger datos
 
-[Registrar resultados en privado](../checklist.es.md)
+| Herramienta | Para qué sirve | Distinción importante |
+| --- | --- | --- |
+| [Código y documentación de restic](https://github.com/restic/restic) | Copias cifradas con versiones, Windows/Linux, BSD-2-Clause | Línea de comandos y contraseña del repositorio; prueba con archivos inocuos y consulta la documentación oficial. |
+| [Código de Cryptomator](https://github.com/cryptomator/cryptomator) | Cifrado de archivos en el cliente antes de sincronizar con la nube | No es una copia por sí solo; código de escritorio GPLv3 con opciones de licencia comercial. |
+| [Preguntas frecuentes de Syncthing](https://docs.syncthing.net/users/faq.html) | Sincronización entre dispositivos | Los cambios y borrados se pueden propagar; requiere copia independiente. |
+| [Historial de versiones de Proton Drive](https://proton.me/support/version-history) | Almacenamiento cifrado alojado e historial de versiones | Los planes gratuitos/de pago tienen límites; conviene conservar una copia recuperable desconectada. |
+
+## 4. Cifrado de disco y sospecha de compromiso
+
+Busca en Inicio **Administrar BitLocker** o revisa Configuración → Privacidad y seguridad → Cifrado del dispositivo (si existe). Las ediciones de Windows y el hardware muestran opciones diferentes. Verifica que puedes recuperar la clave desde otro dispositivo fiable y guárdala separada del disco cifrado. No actives, desactives ni alteres el cifrado sin una vía de recuperación comprobada. [Guía oficial de recuperación de BitLocker](https://support.microsoft.com/es-es/windows/security/encryption/back-up-your-bitlocker-recovery-key).
+
+Si sospechas un compromiso, conserva evidencias y usa un equipo limpio para revisar las cuentas. Una reinstalación debe partir de medios oficiales y archivos personales seleccionados con cuidado; no restaures ejecutables desconocidos, scripts o una imagen completa sin revisar a un PC supuestamente limpio.
+
+**Evidencia:** fecha, tipo de destino (no ruta), muestra restaurada y resultado coincide/no coincide/desconocido. Nunca publiques claves, nombres de archivos ni capturas reales.
+
+**Avanzado:** utiliza restic antes en una carpeta de prueba desechable. Comprueba restauración, verificación del repositorio, permisos y recuperación de contraseña; no ejecutes comandos destructivos de limpieza sobre copias reales.
+
+[Volver a la guía](../README.es.md) · [Fuentes y atribuciones](../SOURCES.es.md)

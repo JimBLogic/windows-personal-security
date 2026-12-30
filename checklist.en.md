@@ -1,15 +1,19 @@
-# Local review worksheet
+# Local review worksheet (do not upload results)
 
 [Español](checklist.es.md) · [Home](README.md)
 
-Copy this template to a local file outside the repository. Do not upload results, logs or personal screenshots.
+Copy the template into a local file outside this repo. Date, Windows version (without identifiers), and approximate duration. Mark the result expected, needs review, unknown, or not applicable. Absence of warnings is not proof of no threats.
 
-| Control | Date | Status | Next action |
-| --- | --- | --- | --- |
-| Windows protection | | Not reviewed | |
-| Accounts and identity | | Not reviewed | |
-| Backups and recovery | | Not reviewed | |
-| Network privacy and gaming | | Not reviewed | |
-| Monitoring and response | | Not reviewed | |
+| Check | Status | Next action / local evidence |
+| --- | --- | --- |
+| Firewall: profiles and active state | Not reviewed | |
+| Defender: provider, updates, history | Not reviewed | |
+| SmartScreen and active hours | Not reviewed | |
+| One vault and MFA; recovery tested | Not reviewed | |
+| Independent backup and restore | Not reviewed | |
+| Recoverable encryption key | Not reviewed | |
+| VPN: connectivity and performance (if used) | Not reviewed | |
+| Monitoring: observation and action | Not reviewed | |
+| Windows permissions and browser test | Not reviewed | |
 
-States: observed, needs review, unknown, or not applicable. An observed state does not certify that the device is free of threats.
+Record the minimum necessary information. Do not store codes, credentials, screenshots, raw logs, network names, addresses or backup files in the repository.

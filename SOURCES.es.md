@@ -2,40 +2,66 @@
 
 [English](SOURCES.en.md) · [Inicio](README.es.md)
 
-Las guías sintetizan instrucciones y recomendaciones; los enlaces permiten verificar directamente cada fuente oficial. No se incluyen capturas de Microsoft ni material de terceros copiado. Las referencias a marcas identifican productos, no implican respaldo ni permiso de reutilización. Los diagramas son ilustraciones conceptuales propias.
+Referencias consultadas el 30/12/2026. Las descripciones sintetizan la documentación oficial para una ruta educativa independiente. No se reproduce un ranking de terceros. PrivacyTools inspira las categorías del catálogo; contiene anuncios y no se toma su clasificación como verificación. Si una página oficial no existe traducida, se conserva su fuente en inglés.
 
-## Protección de Windows
+Las ventanas esquemáticas SVG son ilustraciones originales creadas para explicar rutas y qué revisar, no capturas de Microsoft ni de otros proveedores. Las capturas reales de referencia se consultan en los enlaces oficiales. El propósito no comercial no se presenta como autorización automática de reutilización: se respetan las condiciones de cada autor, incluidas las restricciones de capturas de Microsoft. Las marcas identifican productos y no implican respaldo.
 
-- [Windows Security / Seguridad de Windows](https://support.microsoft.com/en-us/windows/security/windows-security/windows-security-app-overview)
-- [Firewall](https://support.microsoft.com/es-es/windows/security/windows-security/firewall-and-network-protection-in-the-windows-security-app)
-- [Antivirus](https://support.microsoft.com/en-us/windows/security/threat-malware-protection/virus-and-threat-protection-in-the-windows-security-app)
-- [App & browser control / Control de aplicaciones](https://support.microsoft.com/es-es/windows/security/windows-security/app-browser-control-in-the-windows-security-app)
-- [Get-Command](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/get-command)
+## Windows y permisos
 
-## Cuentas e identidad
+- [Seguridad de Windows](https://support.microsoft.com/es-es/windows/security/windows-security/windows-security-app-overview)
+- [Firewall de Windows](https://support.microsoft.com/es-es/windows/security/windows-security/firewall-and-network-protection-in-the-windows-security-app)
+- [Protección contra virus y amenazas](https://support.microsoft.com/es-es/windows/security/threat-malware-protection/virus-and-threat-protection-in-the-windows-security-app)
+- [Control de aplicaciones y explorador](https://support.microsoft.com/es-es/windows/security/windows-security/app-browser-control-in-the-windows-security-app)
+- [Historial de protección](https://support.microsoft.com/en-us/windows/security/windows-security/protection-history-in-the-windows-security-app)
+- [Horas activas de Windows Update](https://support.microsoft.com/es-es/windows/deployment/updates-lifecycle/keep-your-pc-up-to-date-with-active-hours)
+- [Get-Command](https://learn.microsoft.com/es-es/powershell/module/microsoft.powershell.core/get-command)
+- [Get-MpComputerStatus](https://learn.microsoft.com/en-us/powershell/module/defender/get-mpcomputerstatus)
+- [Get-NetFirewallProfile](https://learn.microsoft.com/en-us/powershell/module/netsecurity/get-netfirewallprofile)
+- [Permisos de aplicaciones en Windows](https://support.microsoft.com/es-es/windows/privacy/windows-privacy-settings-that-apps-use)
+- [Diagnóstico y comentarios](https://support.microsoft.com/es-es/windows/privacy/diagnostics-feedback-and-privacy-in-windows)
+- [Clave de recuperación de BitLocker](https://support.microsoft.com/es-es/windows/security/encryption/back-up-your-bitlocker-recovery-key)
+- [Historial de archivos](https://support.microsoft.com/en-us/windows/experience/backup-recovery/backup-and-restore-with-file-history)
+- [Analizador de rendimiento de Defender](https://learn.microsoft.com/en-us/defender-endpoint/tune-performance-defender-antivirus)
 
-- [Proton MFA](https://proton.me/support/two-factor-authentication-2fa)
-- [Proton recovery / Recuperación](https://proton.me/support/set-account-recovery-methods)
-- [Passkeys / Llaves de acceso](https://proton.me/support/pass-use-passkeys)
+## Cuentas y privacidad
 
-## Copias y recuperación
+- [Descarga oficial de Firefox](https://www.mozilla.org/es-ES/firefox/new/)
+- [Protección contra rastreo de Firefox](https://support.mozilla.org/en-US/kb/enhanced-tracking-protection-firefox-desktop)
+- [uBlock Origin](https://github.com/gorhill/uBlock)
+- [Guía de KeePassXC](https://keepassxc.org/docs/KeePassXC_GettingStarted)
+- [Código de KeePassXC y GPL-3.0](https://github.com/keepassxreboot/keepassxc)
+- [Licencias de Bitwarden](https://github.com/bitwarden/clients/blob/main/LICENSE.txt)
+- [Planes personales de Bitwarden](https://bitwarden.com/pricing/)
+- [Aegis (Android)](https://github.com/beemdevelopment/Aegis)
+- [2FAS iOS](https://github.com/twofas/2fas-ios)
+- [2FAS Android](https://github.com/twofas/2fas-android)
+- [Configurar Proton Pass](https://proton.me/support/pass-setup)
+- [Seguridad y código de las aplicaciones Proton Pass](https://proton.me/pass/security)
+- [Planes Proton](https://proton.me/es-es/support/proton-plans)
+- [Proton Authenticator](https://proton.me/es-es/authenticator)
+- [MFA de Proton](https://proton.me/support/two-factor-authentication-2fa)
+- [Recuperación de Proton](https://proton.me/support/set-account-recovery-methods)
+- [Llaves de acceso en Proton Pass](https://proton.me/support/pass-use-passkeys)
+- [Cifrado en Proton Mail](https://proton.me/support/proton-mail-encryption-explained)
+- [Historial de versiones de Proton Drive](https://proton.me/support/version-history)
+- [Proton VPN para Windows](https://protonvpn.com/support/protonvpn-windows-vpn-application)
+- [Interruptor de bloqueo de la VPN](https://protonvpn.com/support/what-is-kill-switch)
+- [Túnel dividido de la VPN](https://protonvpn.com/support/protonvpn-split-tunneling)
+- [Código de Cryptomator](https://github.com/cryptomator/cryptomator)
+- [Código y documentación de restic](https://github.com/restic/restic)
+- [Preguntas frecuentes de Syncthing](https://docs.syncthing.net/users/faq.html)
+- [Código de Signal Desktop](https://github.com/signalapp/Signal-Desktop)
 
-- [BitLocker recovery / Recuperación BitLocker](https://support.microsoft.com/en-us/windows/security/encryption/back-up-your-bitlocker-recovery-key)
-- [File History / Historial de archivos](https://support.microsoft.com/en-us/windows/experience/backup-recovery/backup-and-restore-with-file-history)
-- [Proton Drive version history / Versiones](https://proton.me/support/version-history)
-- [Firmware Integrity Baseline](https://github.com/JimBLogic/firmware-integrity-baseline)
+## Monitorización e investigación
 
-## Privacidad de red y juegos
-
-- [Proton VPN kill switch](https://protonvpn.com/support/what-is-kill-switch)
-- [Proton VPN split tunneling / Túnel dividido](https://protonvpn.com/support/protonvpn-split-tunneling)
-- [Windows firewall](https://support.microsoft.com/en-us/windows/security/windows-security/firewall-and-network-protection-in-the-windows-security-app)
-
-## Monitorización y respuesta
-
-- [Windows Security protection history](https://support.microsoft.com/en-us/windows/security/windows-security/windows-security-app-overview)
+- [Microsoft Sysinternals Autoruns](https://learn.microsoft.com/es-es/sysinternals/downloads/autoruns)
+- [Process Explorer](https://learn.microsoft.com/en-us/sysinternals/downloads/process-explorer)
 - [Sysmon](https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon)
+- [Firmware Integrity Baseline](https://github.com/JimBLogic/firmware-integrity-baseline)
 - [Defensive Homelab](https://github.com/JimBLogic/defensive-homelab-blue-team)
 - [CyberDailyLog](https://github.com/JimBLogic/CyberDailyLog)
 
-- [Microsoft copyright permissions](https://www.microsoft.com/en-us/legal/intellectualproperty/copyright/permissions)
+## Referencias editoriales
+
+- [PrivacyTools (inspiración para descubrir herramientas)](https://privacytools.io/es)
+- [Condiciones de uso de capturas de Microsoft](https://www.microsoft.com/en-us/legal/intellectualproperty/copyright/permissions)

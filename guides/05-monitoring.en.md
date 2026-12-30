@@ -1,30 +1,38 @@
-# Monitoring and response
+# Lightweight monitoring and incident response
 
-[Español](05-monitoring.es.md) · [Home](../README.md)
+[Español](05-monitoring.es.md) · [Home](../README.md) · [Tool catalog](../tools.en.md)
 
-![Monitoring and response — original educational diagram](../assets/05-monitoring.en.svg)
+**Estimated time:** 10–20 min weekly · No additional privileges for the basic path; no tests performed on your device.
 
-## 1. Check
+## 1. Establish a routine with built-in tools
 
-Once a week, look at Windows Security protection history and Windows Update status. Record timestamps and what you observed rather than claiming that an empty history means a clean device.
+![Windows monitoring inspection guide](../assets/monitor.en.svg)
 
-## 2. Review
+- Weekly: open Windows Security → **Protection history**; note any new detection and its action. An empty view is not proof of safety.
+- Settings → Windows Update → Update history: record whether security updates are current and if a restart is pending; schedule it outside gaming hours.
+- Task Manager → Startup apps: review unexpected entries without disabling items you don't recognize. Check the publisher and purpose first.
+- Event Viewer: search Start for Event Viewer; review recent relevant warnings for your own machine only. A single error may be normal. Record time, source and event ID, not private log contents. Compare with the known application behavior.
 
-For an unexpected warning, record the source and time, isolate if there is credible active compromise, and contact a qualified responder when needed. Do not delete evidence or follow a pop-up's instructions blindly.
+## 2. Advanced tools (not needed for the default routine)
 
-## 3. Verify
+| Tool | Model | Practical use |
+| --- | --- | --- |
+| [Process Explorer](https://learn.microsoft.com/en-us/sysinternals/downloads/process-explorer) | Free Microsoft utility, not FOSS | Examine running processes and troubleshoot resource use. |
+| [Microsoft Sysinternals Autoruns](https://learn.microsoft.com/en-us/sysinternals/downloads/autoruns) | Free Microsoft utility, not FOSS | Review auto-start entries. Don't disable/delete unknown entries; investigate first. |
+| [Sysmon](https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon) | Free Microsoft Sysinternals utility, installation changes system | Practice benign process/event monitoring in a disposable VM before installing it on a daily PC. |
+| [Defensive Homelab](https://github.com/JimBLogic/defensive-homelab-blue-team) | Project lab | Learn monitoring and triage with isolated workloads, not on production equipment. |
 
-Keep a local worksheet: date, control, result (observed / needs review / unknown / not applicable), evidence stored locally, next action. Do not publish raw logs or identifiers.
+Only use the official distributors; verify publisher/signature if applicable. These tools may expose account names, paths and network details. Do not upload logs, process lists or files to third-party analysis services by default. Optional online reputation features may transmit identifiers or files; review them before enabling.
 
-## 4. Advanced / optional
+## 3. If a suspicious event occurs
 
-Advanced: learn event monitoring with Sysmon in an isolated VM and documented benign events; installation requires privileges and changes the system, so it is outside this guide's default path. Use the separate Defensive Homelab for hands-on monitoring.
+1. Distinguish an observation from a confirmed incident. Record what you saw, time, source and whether an action already occurred.
+2. If active compromise is credible, disconnect from the network and avoid using the suspected PC for account recovery. Preserve evidence; if there is serious risk, contact a qualified responder.
+3. From an independently trusted device, review high-value account sessions and recovery. Do not follow links in the alert or restore unknown detected files.
+4. After an appropriate recovery, repeat checks and verify backed-up files before returning to regular use. Neither a scan nor an empty log proves complete eradication.
 
-## Official sources and further reading
+**Record privately:** date, source, status, next step and recovery evidence. Use the [worksheet](../checklist.en.md). No malware samples, payloads, exploits, public scans or offensive techniques are required.
 
-- [Windows Security protection history](https://support.microsoft.com/en-us/windows/security/windows-security/windows-security-app-overview)
-- [Sysmon](https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon)
-- [Defensive Homelab](https://github.com/JimBLogic/defensive-homelab-blue-team)
-- [CyberDailyLog](https://github.com/JimBLogic/CyberDailyLog)
+For vulnerability context see [CyberDailyLog](https://github.com/JimBLogic/CyberDailyLog); a vulnerability listing does not show whether your device is affected or compromised.
 
-[Record results privately](../checklist.en.md)
+[Back to guide](../README.md) · [Sources and attribution](../SOURCES.en.md)
