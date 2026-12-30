@@ -12,7 +12,9 @@
 
 ## 2. Firewall y protección de red (8 minutos)
 
-![Ventana didáctica con los perfiles del firewall](../assets/firewall.es.svg)
+![Referencia del firewall: captura completa real y flechas externas](../assets/official/firewall-and-network-protection.es.svg)
+
+*Captura oficial de Microsoft, íntegra y sin alterar; flechas fuera de la imagen. Los valores son ejemplos oficiales, no los de tu equipo. Used with permission from Microsoft. [Artículo oficial](https://support.microsoft.com/es-es/windows/security/windows-security/firewall-and-network-protection-in-the-windows-security-app) · [Original a tamaño completo](https://support.microsoft.com/es-es/windows/media/firewall-and-network-protection.png).*
 
 1. Abre **Firewall y protección de red**. Identifica el perfil activo; una red doméstica puede ser Privada, una Wi-Fi desconocida debe seguir siendo Pública.
 2. Abre cada perfil y comprueba el estado del firewall. Un estado desactivado o inesperado requiere investigación, no un reinicio masivo de reglas.
@@ -21,7 +23,9 @@
 
 ## 3. Antivirus Microsoft Defender (10 minutos)
 
-![Ventana didáctica de comprobación de Defender](../assets/defender.es.svg)
+![Referencia de Defender: captura completa real y flechas externas](../assets/official/virus-and-threat-protection.es.svg)
+
+*Captura oficial de Microsoft, íntegra y sin alterar; flechas fuera de la imagen. Los valores son ejemplos oficiales, no los de tu equipo. Used with permission from Microsoft. [Artículo oficial](https://support.microsoft.com/es-es/windows/security/threat-malware-protection/virus-and-threat-protection-in-the-windows-security-app) · [Original a tamaño completo](https://support.microsoft.com/es-es/windows/media/virus-and-threat-protection.png).*
 
 1. Abre **Protección contra virus y amenazas** → Administrar la configuración (si Defender es el proveedor). Revisa la protección en tiempo real, basada en la nube y contra alteraciones, si aparecen. No las desactives para jugar. Los servicios en la nube implican tratamiento de datos por parte del proveedor: lee la descripción de las opciones y decide conscientemente.
 2. Vuelve a Actualizaciones de protección; comprueba la última actualización de firmas. Ejecuta un examen rápido si quieres revisar el sistema, preferiblemente mientras no juegas.
@@ -30,7 +34,9 @@
 
 ## 4. Reputación y actualizaciones (5–10 minutos)
 
-![Ventana didáctica de protección de aplicaciones y navegación](../assets/reputation.es.svg)
+![Referencia de aplicaciones y explorador: captura completa real y flechas externas](../assets/official/app-and-browser-control-1.es.svg)
+
+*Captura oficial de Microsoft, íntegra y sin alterar; flechas fuera de la imagen. Los valores son ejemplos oficiales, no los de tu equipo. Used with permission from Microsoft. [Artículo oficial](https://support.microsoft.com/es-es/windows/security/windows-security/app-browser-control-in-the-windows-security-app) · [Original a tamaño completo](https://support.microsoft.com/es-es/windows/media/app-and-browser-control-1.png).*
 
 - Abre **Control de aplicaciones y explorador** → Configuración de protección basada en reputación; revisa SmartScreen y la protección frente a aplicaciones potencialmente no deseadas. El Control inteligente de aplicaciones puede no estar disponible en todas las instalaciones. No restablezcas Windows solo para cambiarlo.
 - Configuración → Windows Update → Opciones avanzadas → Horas activas. Define un horario razonable para evitar reinicios inoportunos; mantén las actualizaciones habilitadas.

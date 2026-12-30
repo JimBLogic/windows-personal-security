@@ -4,7 +4,7 @@
 
 Referencias consultadas el 30/12/2026. Las descripciones sintetizan la documentación oficial para una ruta educativa independiente. No se reproduce un ranking de terceros. PrivacyTools inspira las categorías del catálogo; contiene anuncios y no se toma su clasificación como verificación. Si una página oficial no existe traducida, se conserva su fuente en inglés.
 
-Las ventanas esquemáticas SVG son ilustraciones originales creadas para explicar rutas y qué revisar, no capturas de Microsoft ni de otros proveedores. Las capturas reales de referencia se consultan en los enlaces oficiales. El propósito no comercial no se presenta como autorización automática de reutilización: se respetan las condiciones de cada autor, incluidas las restricciones de capturas de Microsoft. Las marcas identifican productos y no implican respaldo.
+Las capturas oficiales se reproducen completas, sin alterar sus imágenes; las flechas y llamadas se sitúan en un margen externo. Las ventanas esquemáticas restantes son ilustraciones conceptuales propias, no capturas de proveedores. El propósito no comercial no se presenta como autorización automática de reutilización: se respetan las condiciones de cada autor, incluidas las restricciones de capturas de Microsoft. Las marcas identifican productos y no implican respaldo.
 
 ## Windows y permisos
 
@@ -20,7 +20,7 @@ Las ventanas esquemáticas SVG son ilustraciones originales creadas para explica
 - [Permisos de aplicaciones en Windows](https://support.microsoft.com/es-es/windows/privacy/windows-privacy-settings-that-apps-use)
 - [Diagnóstico y comentarios](https://support.microsoft.com/es-es/windows/privacy/diagnostics-feedback-and-privacy-in-windows)
 - [Clave de recuperación de BitLocker](https://support.microsoft.com/es-es/windows/security/encryption/back-up-your-bitlocker-recovery-key)
-- [Historial de archivos](https://support.microsoft.com/en-us/windows/experience/backup-recovery/backup-and-restore-with-file-history)
+- [Historial de archivos](https://support.microsoft.com/es-es/windows/experience/backup-recovery/backup-and-restore-with-file-history)
 - [Analizador de rendimiento de Defender](https://learn.microsoft.com/en-us/defender-endpoint/tune-performance-defender-antivirus)
 
 ## Cuentas y privacidad
@@ -65,3 +65,13 @@ Las ventanas esquemáticas SVG son ilustraciones originales creadas para explica
 
 - [PrivacyTools (inspiración para descubrir herramientas)](https://privacytools.io/es)
 - [Condiciones de uso de capturas de Microsoft](https://www.microsoft.com/en-us/legal/intellectualproperty/copyright/permissions)
+
+## Capturas oficiales incluidas
+
+- [Referencia del firewall](https://support.microsoft.com/es-es/windows/security/windows-security/firewall-and-network-protection-in-the-windows-security-app) · [Imagen original](https://support.microsoft.com/es-es/windows/media/firewall-and-network-protection.png). Used with permission from Microsoft.
+- [Referencia de Defender](https://support.microsoft.com/es-es/windows/security/threat-malware-protection/virus-and-threat-protection-in-the-windows-security-app) · [Imagen original](https://support.microsoft.com/es-es/windows/media/virus-and-threat-protection.png). Used with permission from Microsoft.
+- [Referencia de aplicaciones y explorador](https://support.microsoft.com/es-es/windows/security/windows-security/app-browser-control-in-the-windows-security-app) · [Imagen original](https://support.microsoft.com/es-es/windows/media/app-and-browser-control-1.png). Used with permission from Microsoft.
+- [Referencia del historial de protección](https://support.microsoft.com/en-us/windows/security/windows-security/protection-history-in-the-windows-security-app) · [Imagen original](https://support.microsoft.com/es-es/windows/media/protection-history.png). Used with permission from Microsoft.
+- [Referencia del Historial de archivos](https://support.microsoft.com/es-es/windows/experience/backup-recovery/backup-and-restore-with-file-history) · [Imagen original](https://support.microsoft.com/es-es/windows/media/windows-file-history-backup-screenhot.png). Used with permission from Microsoft.
+
+Iconos de categorías y portada de creación propia; no son logotipos oficiales de los proveedores.

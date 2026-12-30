@@ -6,13 +6,15 @@
 
 ## 1. Elige una copia recuperable, no solo sincronización
 
-![Guía visual de copia y restauración](../assets/backup.es.svg)
+![Referencia del Historial de archivos: captura completa real y flechas externas](../assets/official/windows-file-history-backup-screenhot.es.svg)
+
+*Captura oficial de Microsoft, íntegra y sin alterar; flechas fuera de la imagen. Los valores son ejemplos oficiales, no los de tu equipo. El fabricante proporciona esta misma captura en inglés para su artículo en español; las indicaciones sí están traducidas. Used with permission from Microsoft. [Artículo oficial](https://support.microsoft.com/es-es/windows/experience/backup-recovery/backup-and-restore-with-file-history) · [Original a tamaño completo](https://support.microsoft.com/es-es/windows/media/windows-file-history-backup-screenhot.png).*
 
 1. Identifica archivos irreemplazables: documentos, fotos y código de proyectos que todavía no tienen copias comprobadas.
 2. Procura tener tres copias, dos tipos de almacenamiento y una fuera del equipo o protegida independientemente; al menos una copia debería estar desconectada o protegida frente a cambios habituales. La sincronización puede replicar borrados.
 3. Comprueba que el destino sea el disco previsto, tenga espacio suficiente y no sea tu única copia. No formatees nada para esta práctica.
 
-**Ruta integrada en Windows:** conecta un disco externo propio; Panel de control → Sistema y seguridad → Historial de archivos. Selecciona la unidad correcta y actívalo únicamente tras confirmar el destino. Consulta las [capturas e instrucciones oficiales (EN)](https://support.microsoft.com/en-us/windows/experience/backup-recovery/backup-and-restore-with-file-history).
+**Ruta integrada en Windows:** conecta un disco externo propio; Panel de control → Sistema y seguridad → Historial de archivos. Selecciona la unidad correcta y actívalo únicamente tras confirmar el destino. Consulta las [capturas e instrucciones oficiales](https://support.microsoft.com/es-es/windows/experience/backup-recovery/backup-and-restore-with-file-history).
 
 ## 2. Restaura un archivo de prueba inocuo (15 minutos)
 

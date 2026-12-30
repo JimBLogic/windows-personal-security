@@ -6,7 +6,9 @@
 
 ## 1. Choose a recoverable backup, not only sync
 
-![Backup and restoration guide](../assets/backup.en.svg)
+![File History reference: complete real screenshot with external callouts](../assets/official/windows-file-history-backup-screenhot.en.svg)
+
+*Official Microsoft image, complete and unaltered; arrows outside the screenshot. Values are reference examples, not your device. Used with permission from Microsoft. [Official article](https://support.microsoft.com/en-us/windows/experience/backup-recovery/backup-and-restore-with-file-history) · [Full-size original](https://support.microsoft.com/en-us/windows/media/windows-file-history-backup-screenhot.png).*
 
 1. Identify irreplaceable files: personal documents, photographs and project source that do not already have tested copies.
 2. Aim for three copies, two types of storage, one off-site or independently protected; at least one copy should be disconnected or otherwise protected from routine edits. A sync service alone can replicate deletions.

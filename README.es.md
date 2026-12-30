@@ -1,6 +1,8 @@
 # Seguridad personal en Windows 11
 
-[English](README.md) · Guía educativa independiente · Versión 0.2 · No requiere instalación para empezar
+![Windows Personal Security — portada del proyecto](assets/banner.es.svg)
+
+[English](README.md) · Guía educativa independiente · Versión 0.3 · No requiere instalación para empezar
 
 Guía práctica e independiente para proteger un PC personal sin renunciar al uso cotidiano y a los videojuegos. De principiante a avanzado, con rutas de Windows, alternativas gratuitas y de código abierto y un itinerario opcional con Proton. Observa primero, comprueba los resultados y conserva las evidencias en privado.
 
@@ -32,7 +34,7 @@ Guía práctica e independiente para proteger un PC personal sin renunciar al us
 
 - Windows 11 en un equipo propio o autorizado. Ruta básica: sin Python, Docker ni privilegios añadidos. Los pasos pueden variar según edición, idioma y versión; consulta la documentación oficial.
 - No instales todas las herramientas: elige una por función, comprueba fuentes, permisos y recuperación, y haz un cambio reversible cada vez.
-- No subas registros, identificadores, rutas, claves ni capturas personales. El material visual del repositorio son ventanas esquemáticas propias, no capturas ni mediciones reales. Los enlaces de Microsoft conducen a sus instrucciones ilustradas oficiales.
+- No subas registros, identificadores, rutas, claves ni capturas personales. Las capturas oficiales de referencia se muestran completas, con indicaciones fuera de la imagen; no representan los resultados de tu PC. Los demás esquemas son originales.
 - Documentación revisada con fuentes primarias; no se ha ejecutado una auditoría física ni medido el rendimiento en juegos. Un estado correcto no demuestra ausencia de compromiso.
 
 ## Proyectos relacionados, alcances diferentes

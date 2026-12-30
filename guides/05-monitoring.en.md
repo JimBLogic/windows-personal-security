@@ -6,7 +6,9 @@
 
 ## 1. Establish a routine with built-in tools
 
-![Windows monitoring inspection guide](../assets/monitor.en.svg)
+![Protection history reference: complete real screenshot with external callouts](../assets/official/protection-history.en.svg)
+
+*Official Microsoft image, complete and unaltered; arrows outside the screenshot. Values are reference examples, not your device. Used with permission from Microsoft. [Official article](https://support.microsoft.com/en-us/windows/security/windows-security/protection-history-in-the-windows-security-app) · [Full-size original](https://support.microsoft.com/en-us/windows/media/protection-history.png).*
 
 - Weekly: open Windows Security → **Protection history**; note any new detection and its action. An empty view is not proof of safety.
 - Settings → Windows Update → Update history: record whether security updates are current and if a restart is pending; schedule it outside gaming hours.

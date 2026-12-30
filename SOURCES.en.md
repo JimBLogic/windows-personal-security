@@ -4,7 +4,7 @@
 
 References reviewed on 2026-12-30. Descriptions synthesize official documentation for an independent educational path. No third-party ranking is reproduced. PrivacyTools inspired the catalog categories; it contains ads and its rankings are not evidence. If an official translation does not exist, the English source is retained.
 
-The SVG schematic windows are original illustrations explaining navigation and what to inspect, not screenshots of Microsoft or other vendors. Actual reference screenshots are available through the official links. Non-commercial intent is not presented as automatic reuse authorization: the respective authors' conditions, including Microsoft's screenshot restrictions, apply. Brands identify products and do not imply endorsement.
+Official reference screenshots are displayed in full and unmodified; arrows and callouts are placed in an external margin. Remaining schematic windows are original conceptual illustrations, not vendor screenshots. Non-commercial intent is not presented as automatic reuse authorization: the respective authors' conditions, including Microsoft's screenshot restrictions, apply. Brands identify products and do not imply endorsement.
 
 ## Windows and permissions
 
@@ -65,3 +65,13 @@ The SVG schematic windows are original illustrations explaining navigation and w
 
 - [PrivacyTools (discovery inspiration)](https://privacytools.io/)
 - [Microsoft screenshot permissions](https://www.microsoft.com/en-us/legal/intellectualproperty/copyright/permissions)
+
+## Included official reference screenshots
+
+- [Firewall profile reference](https://support.microsoft.com/en-us/windows/security/windows-security/firewall-and-network-protection-in-the-windows-security-app) · [Original image](https://support.microsoft.com/en-us/windows/media/firewall-and-network-protection.png). Used with permission from Microsoft.
+- [Defender protection reference](https://support.microsoft.com/en-us/windows/security/threat-malware-protection/virus-and-threat-protection-in-the-windows-security-app) · [Original image](https://support.microsoft.com/en-us/windows/media/virus-and-threat-protection.png). Used with permission from Microsoft.
+- [App and browser control reference](https://support.microsoft.com/en-us/windows/security/windows-security/app-browser-control-in-the-windows-security-app) · [Original image](https://support.microsoft.com/en-us/windows/media/app-and-browser-control-1.png). Used with permission from Microsoft.
+- [Protection history reference](https://support.microsoft.com/en-us/windows/security/windows-security/protection-history-in-the-windows-security-app) · [Original image](https://support.microsoft.com/en-us/windows/media/protection-history.png). Used with permission from Microsoft.
+- [File History reference](https://support.microsoft.com/en-us/windows/experience/backup-recovery/backup-and-restore-with-file-history) · [Original image](https://support.microsoft.com/en-us/windows/media/windows-file-history-backup-screenhot.png). Used with permission from Microsoft.
+
+Category icons and banner are original design, not vendors' official logos.

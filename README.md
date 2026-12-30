@@ -1,6 +1,8 @@
 # Windows 11 Personal Security
 
-[Español](README.es.md) · Independent educational guide · Version 0.2 · No installation required to start
+![Windows Personal Security — project banner](assets/banner.en.svg)
+
+[Español](README.es.md) · Independent educational guide · Version 0.3 · No installation required to start
 
 An independent, practical guide to protect a personal PC without giving up daily use and gaming. From beginner to advanced, with Windows navigation paths, free and open-source alternatives, and an optional Proton path. Observe first, verify results and keep evidence private.
 
@@ -32,7 +34,7 @@ An independent, practical guide to protect a personal PC without giving up daily
 
 - Windows 11 on a device you own or are authorized to review. Basic path: no Python, Docker or additional privileges. Steps vary by edition, language and version; consult vendor documentation.
 - Do not install every tool: choose one per function, verify sources, permissions and recovery, and make one reversible change at a time.
-- Do not upload logs, identifiers, paths, keys or personal screenshots. Repository visuals are original schematic windows, not screenshots or actual measurements. Microsoft links lead to its official illustrated guidance.
+- Do not upload logs, identifiers, paths, keys or personal screenshots. Official reference screenshots are displayed in full with external annotations; they are not results from your PC. Other diagrams are original.
 - Documentation reviewed against primary sources; no physical audit or gaming benchmarks have been run. A healthy reported state does not establish absence of compromise.
 
 ## Related projects, separate scopes

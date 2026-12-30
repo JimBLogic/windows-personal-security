@@ -6,7 +6,9 @@
 
 ## 1. Establece una rutina con herramientas integradas
 
-![Guía visual de monitorización en Windows](../assets/monitor.es.svg)
+![Referencia del historial de protección: captura completa real y flechas externas](../assets/official/protection-history.es.svg)
+
+*Captura oficial de Microsoft, íntegra y sin alterar; flechas fuera de la imagen. Los valores son ejemplos oficiales, no los de tu equipo. Used with permission from Microsoft. [Artículo oficial](https://support.microsoft.com/en-us/windows/security/windows-security/protection-history-in-the-windows-security-app) · [Original a tamaño completo](https://support.microsoft.com/es-es/windows/media/protection-history.png).*
 
 - Semanalmente: abre Seguridad de Windows → **Historial de protección**; anota toda detección nueva y su acción. Una vista vacía no demuestra seguridad.
 - Configuración → Windows Update → Historial de actualizaciones: anota si las actualizaciones de seguridad están al día y si queda un reinicio pendiente; prográmalo fuera del horario de juegos.

@@ -12,7 +12,9 @@
 
 ## 2. Firewall and network protection (8 minutes)
 
-![Window-style guide to the firewall profiles](../assets/firewall.en.svg)
+![Firewall profile reference: complete real screenshot with external callouts](../assets/official/firewall-and-network-protection.en.svg)
+
+*Official Microsoft image, complete and unaltered; arrows outside the screenshot. Values are reference examples, not your device. Used with permission from Microsoft. [Official article](https://support.microsoft.com/en-us/windows/security/windows-security/firewall-and-network-protection-in-the-windows-security-app) · [Full-size original](https://support.microsoft.com/en-us/windows/media/firewall-and-network-protection.png).*
 
 1. Open **Firewall & network protection**. Identify the active profile; a home network can be Private, an unknown Wi-Fi network should remain Public.
 2. Open each profile and inspect the firewall status. A disabled or unexpected status deserves investigation, not a bulk reset.
@@ -21,7 +23,9 @@
 
 ## 3. Microsoft Defender Antivirus (10 minutes)
 
-![Window-style Defender inspection](../assets/defender.en.svg)
+![Defender protection reference: complete real screenshot with external callouts](../assets/official/virus-and-threat-protection.en.svg)
+
+*Official Microsoft image, complete and unaltered; arrows outside the screenshot. Values are reference examples, not your device. Used with permission from Microsoft. [Official article](https://support.microsoft.com/en-us/windows/security/threat-malware-protection/virus-and-threat-protection-in-the-windows-security-app) · [Full-size original](https://support.microsoft.com/en-us/windows/media/virus-and-threat-protection.png).*
 
 1. Open **Virus & threat protection** → Manage settings (if Defender is the provider). Review real-time protection, cloud-delivered protection and tamper protection if visible. Do not disable them to run games. Cloud services involve provider data processing: read the setting descriptions and decide knowingly.
 2. Go back to Protection updates; check the last signature update. Run a quick scan if you want to check the current system, ideally when not playing.
@@ -30,7 +34,9 @@
 
 ## 4. Reputation and updates (5–10 minutes)
 
-![Window-style browser and app protection guide](../assets/reputation.en.svg)
+![App and browser control reference: complete real screenshot with external callouts](../assets/official/app-and-browser-control-1.en.svg)
+
+*Official Microsoft image, complete and unaltered; arrows outside the screenshot. Values are reference examples, not your device. Used with permission from Microsoft. [Official article](https://support.microsoft.com/en-us/windows/security/windows-security/app-browser-control-in-the-windows-security-app) · [Full-size original](https://support.microsoft.com/en-us/windows/media/app-and-browser-control-1.png).*
 
 - Open **App & browser control** → Reputation-based protection settings; review SmartScreen and potentially unwanted app protection. Smart App Control may not be available on every installation. Don't reset Windows just to change that setting.
 - Settings → Windows Update → Advanced options → Active hours. Set a sensible window to avoid inconvenient restarts; leave update servicing enabled.
