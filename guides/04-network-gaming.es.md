@@ -14,19 +14,23 @@ En tu propio router: consulta la página oficial del fabricante, comprueba si ha
 
 ![Guía visual de configuración y rendimiento de VPN](../assets/vpn.es.svg)
 
+**Referencia visual de Proton** · [Ajustes de Proton VPN para Windows](https://protonvpn.com/es-es/support/protonvpn-windows-vpn-application#settings). Localiza el menú de ajustes y el estado de conexión. Compara los controles con el esquema sin activar ni desactivar funciones.
+
 Una VPN crea un túnel hasta el proveedor. Este se convierte en un punto de confianza; el rastreo, las cookies, los inicios de sesión y el malware son problemas distintos. Elige según tus necesidades, no una promesa de invisibilidad.
 
-- [Proton VPN para Windows](https://protonvpn.com/support/protonvpn-windows-vpn-application) (EN): cliente Windows, planes gratuitos y de pago. Instálalo solo desde el proveedor oficial y elige la arquitectura correcta.
-- Abre la aplicación, conecta a un servidor cercano si procede y revisa el [Interruptor de bloqueo de la VPN](https://protonvpn.com/support/what-is-kill-switch) y el [Túnel dividido de la VPN](https://protonvpn.com/support/protonvpn-split-tunneling) (EN). El interruptor avanzado puede impedir la conexión a Internet cuando la VPN se desconecta; las aplicaciones excluidas por túnel dividido quedan fuera del túnel.
+- [Proton VPN para Windows](https://protonvpn.com/es-es/support/protonvpn-windows-vpn-application): cliente Windows, planes gratuitos y de pago. Instálalo solo desde el proveedor oficial y elige la arquitectura correcta.
+- Abre la aplicación, conecta a un servidor cercano si procede y revisa el [Interruptor de bloqueo de la VPN](https://protonvpn.com/es-es/support/what-is-kill-switch) y el [Túnel dividido de la VPN](https://protonvpn.com/es-es/support/protonvpn-split-tunneling). El interruptor avanzado puede impedir la conexión a Internet cuando la VPN se desconecta; las aplicaciones excluidas por túnel dividido quedan fuera del túnel.
 - Antes de cambiar nada, identifica si tu modelo de riesgos requiere bloqueo al desconectar o una conectividad local más cómoda. Cambia una opción cada vez; no desactives el firewall ni el antivirus de Windows.
 
 ## 3. Comparación reproducible en videojuegos (opcional)
 
+**Plantilla sin resultados.** Registra la latencia en milisegundos. Para hallar la mediana, ordena las tres mediciones de cada columna y elige el valor central.
+
 | Registro | A: configuración actual | B: un cambio justificado |
 | --- | --- | --- |
 | Juego, región y duración | iguales | iguales |
-| Mediana de latencia en 3 pruebas | medida | medida |
-| FPS/tiempo por fotograma, desconexiones | medidos | medidos |
+| Mediana de latencia en 3 pruebas | — | — |
+| FPS/tiempo por fotograma, desconexiones | — | — |
 | Protecciones | documentadas | iguales salvo la opción estudiada |
 
 Utiliza el mismo juego, ajustes, región, duración y unas condiciones de red comparables. No generalices a partir de una sola medición de FPS. Si la latencia o conectividad resulta inaceptable, revierte únicamente ese ajuste de VPN. Algunos juegos restringen las VPN: respeta sus condiciones.

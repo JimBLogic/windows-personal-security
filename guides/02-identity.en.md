@@ -8,6 +8,8 @@
 
 ![Account recovery workflow](../assets/identity.en.svg)
 
+**Visual reference from the KeePassXC Team** · [Creating a database, figure 12](https://keepassxc.org/docs/KeePassXC_GettingStarted#_creating_your_first_database). Locate the database name and the button to continue. You can follow the example without creating a real vault.
+
 - **Free and local:** [KeePassXC setup](https://keepassxc.org/docs/KeePassXC_GettingStarted). Download from the official site, create an encrypted KDBX database protected by a strong unique passphrase, add a dummy entry and reopen it. Store and test an independent encrypted backup. Keep any key file and database from becoming the sole copies of each other.
 - **Free hosted option:** [Bitwarden personal plans](https://bitwarden.com/pricing/). Use the official client and a unique master password; its [client source licenses](https://github.com/bitwarden/clients/blob/main/LICENSE.txt) are mixed, so not every feature is unrestricted FOSS.
 - **Proton option:** [Proton Pass setup](https://proton.me/support/pass-setup). Free and paid tiers exist; the [Proton Pass security and app source](https://proton.me/pass/security) describes open-source apps. Paid plans are optional and add service features; do not confuse free software with a free hosted service.

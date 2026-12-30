@@ -39,7 +39,7 @@ Utiliza las rutas que existan realmente, no archivos privados. Compara el hash d
 | [Código y documentación de restic](https://github.com/restic/restic) | Copias cifradas con versiones, Windows/Linux, BSD-2-Clause | Línea de comandos y contraseña del repositorio; prueba con archivos inocuos y consulta la documentación oficial. |
 | [Código de Cryptomator](https://github.com/cryptomator/cryptomator) | Cifrado de archivos en el cliente antes de sincronizar con la nube | No es una copia por sí solo; código de escritorio GPLv3 con opciones de licencia comercial. |
 | [Preguntas frecuentes de Syncthing](https://docs.syncthing.net/users/faq.html) | Sincronización entre dispositivos | Los cambios y borrados se pueden propagar; requiere copia independiente. |
-| [Historial de versiones de Proton Drive](https://proton.me/support/version-history) | Almacenamiento cifrado alojado e historial de versiones | Los planes gratuitos/de pago tienen límites; conviene conservar una copia recuperable desconectada. |
+| [Historial de versiones de Proton Drive](https://proton.me/es-es/support/version-history) | Almacenamiento cifrado alojado e historial de versiones | Los planes gratuitos/de pago tienen límites; conviene conservar una copia recuperable desconectada. |
 
 ## 4. Cifrado de disco y sospecha de compromiso
 

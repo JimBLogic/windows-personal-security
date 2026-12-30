@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="450" viewBox="0 0 500 450" xml:lang="es" role="img" aria-labelledby="title desc">
+  <title id="title">Tu ruta de aprendizaje</title>
+  <desc id="desc">Seguridad de Windows · Cuentas y recuperación · Copias y restauración · Red y videojuegos · Revisión semanal · Permisos y navegador</desc>
+  <rect width="500" height="450" rx="22" fill="#11253a"/>
+  <g font-family="system-ui,sans-serif">
+    <text x="25" y="47" fill="#fff" font-size="31" font-weight="700">Tu ruta de aprendizaje</text>
+    <path d="M48 95V396" stroke="#56939d" stroke-width="3"/>
+    <circle cx="48" cy="96" r="22" fill="#76e5cf"/>
+    <text x="48" y="105" font-size="25" font-weight="750" text-anchor="middle" fill="#102b40">1</text>
+    <text x="89" y="105" font-size="27" font-weight="600" fill="#f3f8fc">Seguridad de Windows</text>
+    <circle cx="48" cy="156" r="22" fill="#76e5cf"/>
+    <text x="48" y="165" font-size="25" font-weight="750" text-anchor="middle" fill="#102b40">2</text>
+    <text x="89" y="165" font-size="27" font-weight="600" fill="#f3f8fc">Cuentas y recuperación</text>
+    <circle cx="48" cy="216" r="22" fill="#76e5cf"/>
+    <text x="48" y="225" font-size="25" font-weight="750" text-anchor="middle" fill="#102b40">3</text>
+    <text x="89" y="225" font-size="27" font-weight="600" fill="#f3f8fc">Copias y restauración</text>
+    <circle cx="48" cy="276" r="22" fill="#76e5cf"/>
+    <text x="48" y="285" font-size="25" font-weight="750" text-anchor="middle" fill="#102b40">4</text>
+    <text x="89" y="285" font-size="27" font-weight="600" fill="#f3f8fc">Red y videojuegos</text>
+    <circle cx="48" cy="336" r="22" fill="#76e5cf"/>
+    <text x="48" y="345" font-size="25" font-weight="750" text-anchor="middle" fill="#102b40">5</text>
+    <text x="89" y="345" font-size="27" font-weight="600" fill="#f3f8fc">Revisión semanal</text>
+    <circle cx="48" cy="396" r="22" fill="#76e5cf"/>
+    <text x="48" y="405" font-size="25" font-weight="750" text-anchor="middle" fill="#102b40">6</text>
+    <text x="89" y="405" font-size="27" font-weight="600" fill="#f3f8fc">Permisos y navegador</text>
+  </g>
+</svg>

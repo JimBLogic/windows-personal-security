@@ -30,7 +30,7 @@
 1. Abre **Protección contra virus y amenazas** → Administrar la configuración (si Defender es el proveedor). Revisa la protección en tiempo real, basada en la nube y contra alteraciones, si aparecen. No las desactives para jugar. Los servicios en la nube implican tratamiento de datos por parte del proveedor: lee la descripción de las opciones y decide conscientemente.
 2. Vuelve a Actualizaciones de protección; comprueba la última actualización de firmas. Ejecuta un examen rápido si quieres revisar el sistema, preferiblemente mientras no juegas.
 3. Abre **Historial de protección**; revisa acciones pendientes, fechas y elementos afectados en privado. No restaures ni permitas una detección solo porque lo diga un juego o un foro.
-4. Revisa las exclusiones sin añadir ninguna. Las exclusiones amplias reducen la visibilidad. Que un juego vaya lento no basta para justificarlas. **Evidencia:** proveedor, estado de protección y última actualización; el historial permanece privado. [Guía de Defender](https://support.microsoft.com/es-es/windows/security/threat-malware-protection/virus-and-threat-protection-in-the-windows-security-app) · [Historial de protección (EN)](https://support.microsoft.com/en-us/windows/security/windows-security/protection-history-in-the-windows-security-app).
+4. Revisa las exclusiones sin añadir ninguna. Las exclusiones amplias reducen la visibilidad. Que un juego vaya lento no basta para justificarlas. **Evidencia:** proveedor, estado de protección y última actualización; el historial permanece privado. [Guía de Defender](https://support.microsoft.com/es-es/windows/security/threat-malware-protection/virus-and-threat-protection-in-the-windows-security-app) · [Historial de protección](https://support.microsoft.com/es-es/windows/security/windows-security/protection-history-in-the-windows-security-app).
 
 ## 4. Reputación y actualizaciones (5–10 minutos)
 
@@ -60,7 +60,7 @@ Get-NetFirewallProfile | Select-Object Name,Enabled
 
 Muestran el estado declarado por el sistema, no prueban la ausencia de malware. [Get-MpComputerStatus](https://learn.microsoft.com/en-us/powershell/module/defender/get-mpcomputerstatus) · [Get-NetFirewallProfile](https://learn.microsoft.com/en-us/powershell/module/netsecurity/get-netfirewallprofile) (EN).
 
-**Avanzado (opcional):** usa el [Analizador de rendimiento de Defender](https://learn.microsoft.com/en-us/defender-endpoint/tune-performance-defender-antivirus) (EN) cuando exista una pérdida de rendimiento medible. Algunas operaciones requieren privilegios elevados; las trazas pueden incluir procesos y rutas. Guárdalas en privado y revisa la documentación y el consumo de recursos antes de grabar. Nunca desactives la protección solo para comparar.
+**Avanzado (opcional):** usa el [Analizador de rendimiento de Defender](https://learn.microsoft.com/es-es/defender-endpoint/tune-performance-defender-antivirus) cuando exista una pérdida de rendimiento medible. Algunas operaciones requieren privilegios elevados; las trazas pueden incluir procesos y rutas. Guárdalas en privado y revisa la documentación y el consumo de recursos antes de grabar. Nunca desactives la protección solo para comparar.
 
 **Detente y busca ayuda:** protección desactivada sin explicación, detecciones repetidas o indicios de compromiso activo. Continúa por [monitorización y respuesta](05-monitoring.es.md), no por una exclusión nueva.
 
